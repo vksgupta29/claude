@@ -1,11 +1,53 @@
 {
   "items": [
     {
+      "source": "Stock Exchanges",
+      "date": "2026-12-15",
+      "title": "BSE Notice 20261215-41: XBRL-only filing under Regulations 13(3) and 50 for entities with listed debt",
+      "summary": "BSE reiterated that entities with listed non-convertible securities must submit disclosures under Regulations 13(3) and 50 of the SEBI LODR Regulations only in XBRL format.",
+      "url": "https://www.bseindia.com"
+    },
+    {
+      "source": "Stock Exchanges",
+      "date": "2026-12-14",
+      "title": "MSE circular: suspension of trading in listed companies with fundamental issues",
+      "summary": "The exchange issued the procedure under the SEBI framework. Before suspending trading, it gives written notice to the company and its promoters and publishes a public notice, and other exchanges where the shares are listed are informed.",
+      "url": "https://www.msei.in/SX-Content/Company-Circulars/2026/December/EXCHANGE-14-DEC-2026-SUSPENSION-OF-TRADING-IN-LISTED-COMPANIES-HAVING-FUNDAMENTAL-ISSUES-RELATING-TO-THEIR-EXISTENCE--FINANCIAL-POSITION--PERFORMANCE--OWNERSHIP-AND-GOVERNANCE.pdf"
+    },
+    {
+      "source": "Stock Exchanges",
+      "date": "2026-12-08",
+      "title": "BSE guidance on promoters' trades during the compulsory market-making period for SME companies",
+      "summary": "SME companies and their promoters must follow Regulation 261(7) of the SEBI ICDR Regulations, 2018, read with the SEBI Master Circular of 30 December 2024.",
+      "url": "https://www.bseindia.com"
+    },
+    {
+      "source": "Stock Exchanges",
+      "date": "2026-12-02",
+      "title": "BSE Notice 20261202-11: revised criteria for migration from SME segment to Main Board",
+      "summary": "Revised eligibility, including market capitalisation and revenue requirements, a minimum three-year listing track record and no outstanding LODR non-compliance. Applications received on or after 2 December 2026 are processed under the new criteria.",
+      "url": "https://www.bseindia.com"
+    },
+    {
       "source": "IBBI",
       "date": "2026-10-30",
       "title": "CIRP (Fifth Amendment) Regulations, 2026 and Circular IBBI/CIRP/110/2026 on real estate insolvency",
       "summary": "IBBI strengthened the resolution framework for corporate debtors with real estate projects to protect homebuyers. The circular addresses the interface between insolvency and RERA and applies to insolvency professionals and their agencies.",
       "url": "https://ibbi.gov.in/search/index/whatsnew"
+    },
+    {
+      "source": "Stock Exchanges",
+      "date": "2026-10-30",
+      "title": "NSE circular: more time for accessibility audits of digital platforms",
+      "summary": "Following a SEBI letter of 30 October 2026, NSE conveyed the extension for appointing an IAAP auditor and conducting accessibility audits of digital platforms.",
+      "url": "https://nsearchives.nseindia.com/content/circulars/COMP77216.pdf"
+    },
+    {
+      "source": "Stock Exchanges",
+      "date": "2026-10-28",
+      "title": "NSE Circular 52/2026: common violations found in inspections of trading members",
+      "summary": "The exchange listed common violations and deficiencies seen in inspections for October 2025 to March 2026 and asked trading members to strengthen their systems.",
+      "url": "https://nsearchives.nseindia.com/content/circulars/INSP77149.pdf"
     },
     {
       "source": "GST & Customs",
@@ -50,7 +92,7 @@
       "url": "https://www.mca.gov.in"
     },
     {
-      "source": "ROC",
+      "source": "MCA",
       "date": "2026-10-24",
       "title": "Annual filings with the Registrar: relief covers AOC-4, its variants, MGT-7 and MGT-7A",
       "summary": "Companies can file AOC-4 (including consolidated, XBRL and NBFC versions) for FY 2025-26 by 31 December 2026, and MGT-7 or MGT-7A by 31 January 2027, with no additional fee.",
@@ -69,6 +111,13 @@
       "title": "Income-tax (Seventh Amendment) Rules, 2026: new Form 173A",
       "summary": "Form 173A is now needed to claim the exemption on interest and capital gains from government securities under the Income-tax Act, 2025.",
       "url": "https://www.incometaxindia.gov.in/notifications"
+    },
+    {
+      "source": "Stock Exchanges",
+      "date": "2026-10-14",
+      "title": "NSE Circular 44/2026: deceased investors and KYC on-hold accounts",
+      "summary": "Trading members must block debit transactions in accounts of deceased investors and close their client codes before 31 October 2026. Clients whose KYC is 'on hold' with KRAs cannot trade or square off positions from 31 October 2026.",
+      "url": "https://nsearchives.nseindia.com/content/circulars/ISC76893.pdf"
     },
     {
       "source": "Income Tax",
@@ -92,7 +141,7 @@
       "url": "https://www.incometaxindia.gov.in/notifications"
     },
     {
-      "source": "ROC",
+      "source": "MCA",
       "date": "2026-09-15",
       "title": "Companies Compliance Facilitation Scheme, 2026 closes on 15 September 2026",
       "summary": "Under the scheme, companies could make pending filings with the Registrar on normal filing fees plus 10% of the additional fee. After it closed, normal additional fees apply again.",
@@ -113,11 +162,25 @@
       "url": "https://ibbi.gov.in/legal-framework/circulars"
     },
     {
+      "source": "NCLT",
+      "date": "2026-09-03",
+      "title": "Circular: duplex (back-to-back) printing of pleadings and documents filed before the NCLT",
+      "summary": "The NCLT issued a circular on printing pleadings and documents on both sides of the page when filing before the Tribunal.",
+      "url": "https://www.nclt.gov.in/circulars"
+    },
+    {
       "source": "SEBI",
       "title": "ETF price band circular: deadline moved to 7 September",
       "summary": "Implementation of the 15 June 2026 circular on ETF base price, price bands and pre-open call auction was pushed from 1 to 7 September.",
       "url": "https://www.sebi.gov.in",
       "date": "2026-08-28"
+    },
+    {
+      "source": "NCLT",
+      "date": "2026-08-25",
+      "title": "Circular: filing of documents pursuant to directions of the Bench",
+      "summary": "Sets out how documents are to be filed when a Bench directs a party to file them.",
+      "url": "https://www.nclt.gov.in/circulars"
     },
     {
       "source": "SEBI",
@@ -139,6 +202,13 @@
       "title": "Companies (Indian Accounting Standards) Amendment Rules, 2026",
       "summary": "MCA notification dated 12 August 2026 amends the Ind AS rules under the Companies Act, 2013.",
       "url": "https://www.mca.gov.in"
+    },
+    {
+      "source": "NCLT",
+      "date": "2026-08-12",
+      "title": "Administrative instructions on listing of cases and preparation of daily cause lists",
+      "summary": "Standardises Registry scrutiny, registration and first listing across Benches. Newly marked matters are to be listed within three working days, and standard mentioning, adjournment and appearance slips are prescribed. In force immediately.",
+      "url": "https://www.nclt.gov.in/circulars"
     },
     {
       "source": "SEBI",
@@ -232,6 +302,13 @@
       "date": "2026-06-09"
     },
     {
+      "source": "NCLT",
+      "date": "2026-06-05",
+      "title": "Circular: filing of Vakalatnama and Memorandum of Appearance, and appearance before the NCLT",
+      "summary": "Prescribes how counsel and authorised representatives file their authority and appear before the Tribunal.",
+      "url": "https://www.nclt.gov.in/circulars"
+    },
+    {
       "source": "IBBI",
       "date": "2026-06-04",
       "title": "IBBI amends several regulations to implement the IBC (Amendment) Act, 2026",
@@ -300,6 +377,13 @@
       "summary": "Updates the list of goods with specific GST rates to match the Finance Act 2026.",
       "url": "https://www.cbic.gov.in",
       "date": "2026-04-30"
+    },
+    {
+      "source": "NCLT",
+      "date": "2026-04-27",
+      "title": "Order: classes of matters to be heard by Single Judicial Member Benches",
+      "summary": "Under the proviso to section 419(3) of the Companies Act, 2013, procedural, uncontested and urgent matters can be heard by a Single Judicial Member Bench. Applies to all Benches with immediate effect.",
+      "url": "https://www.nclt.gov.in/circulars"
     },
     {
       "source": "MCA",
