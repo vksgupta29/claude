@@ -249,3 +249,24 @@ textarea{min-height:130px;resize:vertical}
 .ameta{font-size:14px;color:var(--muted);margin-bottom:26px!important}
 @media (min-width:981px) and (max-width:1120px){.primary-nav{gap:15px}.primary-nav a{font-size:12.5px}}
 @media (max-width:700px){.aitem{grid-template-columns:1fr;gap:6px}}
+
+/*article2*/
+.article-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:64px;align-items:start}
+.article-wrap .article{max-width:none}
+.article-side{position:sticky;top:110px;display:grid;gap:20px}
+.side-card{border:1px solid var(--line);border-top:4px solid var(--brass2);background:var(--ivory);padding:22px 24px}
+.side-card h3{font-size:17px;margin-bottom:12px}
+.side-card p{margin:0 0 10px;font-size:15px;color:#39434d}.side-card p.small{font-size:13px;color:var(--muted);margin:0}
+.toc{list-style:none;margin:0;padding:0}
+.toc li{border-top:1px solid var(--soft)}
+.toc a{display:block;padding:9px 0;font-size:14px;font-weight:500;color:var(--ink);border:0}
+.toc a:hover{color:var(--brassd)}
+.faq{margin:0 0 20px;border-top:2px solid var(--navy)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font-weight:600;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:22px;color:var(--brassd);font-weight:400}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 18px;padding-right:36px}
+.article .tbl table{min-width:640px}
+@media (max-width:980px){.article-wrap{grid-template-columns:minmax(0,1fr);gap:30px}.article-side{position:static;order:-1}}
