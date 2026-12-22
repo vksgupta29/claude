@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T07:35:30+00:00",
+  "updated": "2026-12-22T07:44:21+00:00",
   "items": [
+    {
+      "source": "SEBI",
+      "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+      "date": "2026-12-22",
+      "summary": ""
+    },
+    {
+      "source": "RBI",
+      "title": "34 th Meeting of the FSDC Sub-Committee",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
+      "date": "2026-12-21",
+      "summary": "A meeting of the Sub-Committee of the Financial Stability and Development Council (FSDC-SC) was held today at the Reserve Bank of India, Mumbai. Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting. The Sub-Committee…"
+    },
     {
       "source": "SEBI",
       "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
@@ -114,13 +128,6 @@
       "summary": ""
     },
     {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-      "date": "2026-12-15",
-      "summary": ""
-    },
-    {
       "source": "Stock Exchanges",
       "date": "2026-12-14",
       "title": "MSE circular: suspension of trading in listed companies with fundamental issues",
@@ -189,13 +196,6 @@
       "title": "BSE Notice 20261202-11: revised criteria for migration from SME segment to Main Board",
       "summary": "Revised eligibility, including market capitalisation and revenue requirements, a minimum three-year listing track record and no outstanding LODR non-compliance. Applications received on or after 2 December 2026 are processed under the new criteria.",
       "url": "https://www.bseindia.com"
-    },
-    {
-      "source": "SEBI",
-      "title": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
-      "date": "2026-12-02",
-      "summary": ""
     },
     {
       "source": "IBBI",
