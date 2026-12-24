@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-23T07:34:32+00:00",
+  "updated": "2026-12-24T07:41:31+00:00",
   "items": [
+    {
+      "source": "SEBI",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "date": "2026-12-24",
+      "summary": ""
+    },
     {
       "source": "SEBI",
       "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
@@ -180,13 +187,6 @@
       "source": "SEBI",
       "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
       "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
-      "date": "2026-12-04",
-      "summary": ""
-    },
-    {
-      "source": "SEBI",
-      "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
       "date": "2026-12-04",
       "summary": ""
     },
