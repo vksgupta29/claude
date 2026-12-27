@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.indamicus.com/sitemap.xml
+Sitemap: https://indamicus.com/sitemap.xml
