@@ -1,19 +1,96 @@
 {
-  "updated": "2026-12-29T08:38:16+00:00",
+  "updated": "2026-12-30T08:13:55+00:00",
   "items": [
     {
-      "source": "RBI",
-      "title": "Overseas Direct Investment for October 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
-      "date": "2026-12-28",
-      "summary": "The Reserve Bank of India has today released the data on Overseas Direct Investment , both under Automatic Route and the Approval Route, for the month of November 2026. Ajit Prasad Deputy General Manager (Communications) Press Release:…"
+      "source": "SEBI",
+      "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+      "date": "2026-12-30",
+      "summary": ""
     },
     {
       "source": "RBI",
-      "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-      "date": "2026-12-28",
-      "summary": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise…"
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/358 DOR.RAUG.AUT.REC.No.301/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/357 DOR.RAUG.AUT.REC.No.300/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/356 DOR.RAUG.AUT.REC.No.299/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/355 DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/354 DOR.RAUG.AUT.REC.No.297/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/353 DOR.RAUG.AUT.REC.No.296/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of…"
+    },
+    {
+      "source": "RBI",
+      "title": "Government Sponsored Schemes - Implementation",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/2026-27/352 FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 December 29, 2026 The Chairman / Managing Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co-operative Banks and Rural…"
+    },
+    {
+      "source": "RBI",
+      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India…"
+    },
+    {
+      "source": "RBI",
+      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+      "date": "2026-12-29",
+      "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons – Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation…"
+    },
+    {
+      "source": "RBI",
+      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+      "date": "2026-12-29",
+      "summary": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which…"
+    },
+    {
+      "source": "RBI",
+      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+      "date": "2026-12-29",
+      "summary": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the…"
     },
     {
       "source": "SEBI",
@@ -21,41 +98,6 @@
       "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "date": "2026-12-24",
       "summary": ""
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-      "date": "2026-12-24",
-      "summary": "RBI/DPSS/2026-27/485 CO.DPSS.POLC.No.S993/02-10-007/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2.…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-      "date": "2026-12-24",
-      "summary": "RBI/DPSS/2026-27/484 CO.DPSS.POLC.No.S992/02-10-006/2026-27 December 24, 2026 Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2.…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "date": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "RBI",
-      "title": "RBI Bulletin – December 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-      "date": "2026-12-24",
-      "summary": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and…"
-    },
-    {
-      "source": "RBI",
-      "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-      "date": "2026-12-24",
-      "summary": "Reserve Bank of India had invited entries under the captioned scheme vide Press Release dated August 04, 2026 . On evaluation of the entries received, it has been decided to award the book ‘लोक वित्त (सिद्धांत, व्यवहार और समकालीन…"
     },
     {
       "source": "SEBI",
@@ -70,41 +112,6 @@
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
       "date": "2026-12-22",
       "summary": ""
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "date": "2026-12-22",
-      "summary": "RBI/DOR/2026-27/349 DOR.GOV.REC.No.293/18.10.006/2026-27 December 22, 2026 Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Asset…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "date": "2026-12-22",
-      "summary": "RBI/DOR/2026-27/348 DOR.GOV.REC.No.292/18.10.016/2026-27 December 22, 2026 Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Credit Information…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "date": "2026-12-22",
-      "summary": "RBI/DOR/2026-27/347 DOR.GOV.REC.No.291/18.10.013/2026-27 December 22, 2026 Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "date": "2026-12-22",
-      "summary": "RBI/DOR/2026-27/346 DOR.GOV.REC.No.290/18.10.015/2026-27 December 22, 2026 Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Rural…"
-    },
-    {
-      "source": "RBI",
-      "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "date": "2026-12-22",
-      "summary": "RBI/DOR/2026-27/345 DOR.GOV.REC.No.289/18.10.014/2026-27 December 22, 2026 Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Urban…"
     },
     {
       "source": "SEBI",
@@ -182,13 +189,6 @@
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
       "date": "2026-12-05",
       "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)"
-    },
-    {
-      "source": "SEBI",
-      "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
-      "date": "2026-12-04",
-      "summary": ""
     },
     {
       "source": "Stock Exchanges",
