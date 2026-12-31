@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-30T08:13:55+00:00",
+  "updated": "2026-12-31T08:15:35+00:00",
   "items": [
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "SEBI",
+      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "date": "2026-12-31",
+      "summary": ""
+    },
+    {
+      "source": "RBI",
+      "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+      "date": "2026-12-31",
+      "summary": "As announced in the Statement on Developmental and Regulatory Policies released along with the Monetary Policy Statement on December 04, 2026 , the Reserve Bank is putting in place a mechanism for a structured customer service interface…"
+    },
+    {
+      "source": "RBI",
+      "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
+      "date": "2026-12-31",
+      "summary": "(Amount in ₹ crore) SCHEDULED COMMERCIAL BANKS (Including RRBs, SFBs, PBs and LABs) ALL SCHEDULED BANKS 15-Dec-2025 30-Nov-2026 15-Dec-2026 15-Dec-2025 30-Nov-2026 15-Dec-2026 I LIABILITIES TO THE BKG.SYSTEM (A) a) Demand & Time deposits…"
+    },
     {
       "source": "SEBI",
       "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
@@ -79,20 +149,6 @@
       "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons – Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation…"
     },
     {
-      "source": "RBI",
-      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-      "date": "2026-12-29",
-      "summary": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which…"
-    },
-    {
-      "source": "RBI",
-      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-      "date": "2026-12-29",
-      "summary": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the…"
-    },
-    {
       "source": "SEBI",
       "title": "Framework for deployment of funds by Clearing Corporations",
       "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
@@ -114,39 +170,11 @@
       "summary": ""
     },
     {
-      "source": "SEBI",
-      "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
-      "date": "2026-12-19",
-      "summary": ""
-    },
-    {
-      "source": "SEBI",
-      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
-      "date": "2026-12-16",
-      "summary": ""
-    },
-    {
       "source": "Stock Exchanges",
       "date": "2026-12-15",
       "title": "BSE Notice 20261215-41: XBRL-only filing under Regulations 13(3) and 50 for entities with listed debt",
       "summary": "BSE reiterated that entities with listed non-convertible securities must submit disclosures under Regulations 13(3) and 50 of the SEBI LODR Regulations only in XBRL format.",
       "url": "https://www.bseindia.com"
-    },
-    {
-      "source": "SEBI",
-      "title": "Review of Periodic Reporting format for Credit Rating Agencies",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
-      "date": "2026-12-15",
-      "summary": ""
-    },
-    {
-      "source": "SEBI",
-      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
-      "date": "2026-12-15",
-      "summary": ""
     },
     {
       "source": "Stock Exchanges",
@@ -156,39 +184,11 @@
       "url": "https://www.msei.in/SX-Content/Company-Circulars/2026/December/EXCHANGE-14-DEC-2026-SUSPENSION-OF-TRADING-IN-LISTED-COMPANIES-HAVING-FUNDAMENTAL-ISSUES-RELATING-TO-THEIR-EXISTENCE--FINANCIAL-POSITION--PERFORMANCE--OWNERSHIP-AND-GOVERNANCE.pdf"
     },
     {
-      "source": "SEBI",
-      "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
-      "date": "2026-12-09",
-      "summary": ""
-    },
-    {
-      "source": "SEBI",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
-      "date": "2026-12-09",
-      "summary": ""
-    },
-    {
       "source": "Stock Exchanges",
       "date": "2026-12-08",
       "title": "BSE guidance on promoters' trades during the compulsory market-making period for SME companies",
       "summary": "SME companies and their promoters must follow Regulation 261(7) of the SEBI ICDR Regulations, 2018, read with the SEBI Master Circular of 30 December 2024.",
       "url": "https://www.bseindia.com"
-    },
-    {
-      "source": "SEBI",
-      "title": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
-      "date": "2026-12-05",
-      "summary": ""
-    },
-    {
-      "source": "SEBI",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd.…",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
-      "date": "2026-12-05",
-      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)"
     },
     {
       "source": "Stock Exchanges",
